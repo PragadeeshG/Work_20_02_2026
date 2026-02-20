@@ -1,0 +1,15 @@
+create table if not exists table_dump_result_handler_metadata(
+metadata_id Integer not null,
+metadata_owner varchar(255) null,
+active_account char null,
+metadata_type_id Integer null,
+metadata_type varchar(255) null,
+metadata_status varchar(255) null,
+metadata_description Integer null,
+change_own_id Integer null,
+owned_by_root varchar(255) null,
+worker_queue_id Integer null,
+worker_queue_name varchar(255) null,
+status varchar(255) null,
+master_queue varchar(255) null,
+constraint table_dump_result_handler_metadata_pk primary key(metadata_id));
